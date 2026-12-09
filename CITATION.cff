@@ -7,5 +7,6 @@ authors:
 - family-names: Heller
   given-names: Raban
   orcid: https://orcid.org/0000-0001-8006-9742
+  affiliation: "Ulm University; Technische Universität Berlin; Charité – Universitätsmedizin Berlin"
 repository-code: https://github.com/CTTIR/shinylaunchR
 license: Apache-2.0
