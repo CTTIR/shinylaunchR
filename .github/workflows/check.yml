@@ -30,7 +30,7 @@ jobs:
         timeout-minutes: 10
         run: npx vitest run --reporter=default --reporter=json --outputFile=.qualification/unit-tests.json
       - name: Install R for isolated integration checks
-        uses: r-lib/actions/setup-r@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05 # v2
+        uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a # v2
       - run: npm run package:dir
         env:
           CSC_IDENTITY_AUTO_DISCOVERY: 'false'
