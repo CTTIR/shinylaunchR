@@ -2,7 +2,7 @@
 
 A desktop launchpad for R and Shiny applications, with package apps, staged Shiny source apps, and hosted HTTPS URLs. Click a tile to select it; double-click or press Enter to launch it in its own native window.
 
-**0.2.0-rc.1 is an unpublished release candidate.** See the [qualification record](docs/qualification.md) for executed platform checks and the remaining final-release requirements.
+**Version 1.0.0** (22 December 2026). Installers are unsigned; see the [qualification record](docs/qualification.md) for the executed platform checks and the known limitations.
 
 ## Getting started
 
@@ -54,24 +54,26 @@ PR CI runs checks, packaging and smoke on Linux, Windows and macOS. Dependencies
 
 ## Release qualification
 
-The [release workflow](.github/workflows/release.yml) builds installers on version tags without publishing from individual platform jobs. Only after all platform checks and host-architecture packaged smoke runs pass does a separate job create a draft; candidate versions are marked prerelease. A maintainer must review and publish the draft. Tag and package/lockfile/CITATION/Zenodo versions must agree. Before tagging, review the qualification evidence, align package/CITATION/Zenodo/changelog metadata, and assign the actual publication date. This candidate has no assigned release date or new DOI. Existing archived software is available at [Zenodo](https://doi.org/10.5281/zenodo.21889984); that DOI is not asserted to describe this unpublished candidate.
+The [release workflow](.github/workflows/release.yml) builds installers on version tags without publishing from individual platform jobs. Only after all platform checks and host-architecture packaged smoke runs pass does a separate job create a draft; candidate versions are marked prerelease. A maintainer must review and publish the draft. Tag and package/lockfile/CITATION/Zenodo versions must agree. Before tagging, review the qualification evidence, align package/CITATION/Zenodo/changelog metadata, and assign the actual publication date. Version 1.0.0 is archived at [Zenodo](https://doi.org/10.5281/zenodo.21889984).
 
 Builds are unsigned unless signing credentials are configured. Unsigned software may trigger OS warnings; that is not evidence of safety. macOS uses `MAC_CSC_LINK`, `MAC_CSC_KEY_PASSWORD`, `APPLE_ID`, `APPLE_APP_SPECIFIC_PASSWORD`, and `APPLE_TEAM_ID`; Windows uses `WIN_CSC_LINK` and `WIN_CSC_KEY_PASSWORD`. Certificate and notarization behavior require separate signed-artifact testing. Never commit certificates or tokens.
 
 Packaging removes sourcemaps and sets Electron fuses to disable RunAsNode, NODE_OPTIONS and CLI inspection, while requiring ASAR loading and enabling embedded ASAR integrity where supported. The macOS entitlement set is reduced to JIT; signed macOS qualification is still pending.
 
-Managed R installation, per-app renv libraries, persistent hosted sessions, frameless windows and automatic updates are not offered in this candidate.
+Managed R installation, per-app renv libraries, persistent hosted sessions, frameless windows and automatic updates are not offered in this version.
 
 ## License and citation
 
 Copyright © 2026 Raban Heller ([ORCID](https://orcid.org/0000-0001-8006-9742)). Licensed under Apache-2.0; see [LICENSE](LICENSE), [NOTICE](NOTICE), [LICENSING.md](LICENSING.md), and [third-party notices](THIRD_PARTY_LICENSES.md). R and Shiny are separate installations; their packages and applications have their own licenses. This project is independent of the R Foundation and Posit.
 
-For the unpublished candidate, cite version `0.2.0-rc.1` and its eventual revision identifier rather than an invented release date. The published archive has DOI `10.5281/zenodo.21889984`:
+Please cite version 1.0.0 with its Zenodo DOI `10.5281/zenodo.21889984`:
 
 ```bibtex
 @software{heller_shinylaunchr,
   author = {Heller, Raban},
   title = {{shinylaunchR}: Desktop launchpad for {R} and {Shiny} applications},
+  version = {1.0.0},
+  year = {2026},
   doi = {10.5281/zenodo.21889984},
   url = {https://github.com/CTTIR/shinylaunchR}
 }

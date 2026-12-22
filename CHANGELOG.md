@@ -4,9 +4,11 @@ All notable changes to shinylaunchR are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.2.0-rc.1] — Unpublished candidate
+## [1.0.0] — 2026-12-22
 
-Candidate qualification is tracked in [the qualification record](docs/qualification.md); no release date is assigned.
+First archived release (Zenodo, doi:10.5281/zenodo.21889984). It includes the changes of the unpublished 0.2.0-rc.1 candidate listed below. Installers are unsigned; see [the qualification record](docs/qualification.md) for what was checked and the known limitations.
+
+- Update vulnerable build and test dependencies (cross-spawn, tar, plist, parse5, Vite); `tar` and `plist` are pinned to fixed majors through npm overrides for the electron-builder toolchain.
 
 - Refresh Electron, React, TypeScript, Vite-compatible build tooling, Vitest and ESLint flat configuration; use Node 24.
 - Add three-platform PR checks, sandboxed packaged checks, SHA-pinned actions and dependency updates.

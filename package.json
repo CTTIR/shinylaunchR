@@ -1,6 +1,6 @@
 {
   "name": "shinylaunchr",
-  "version": "0.2.0-rc.1",
+  "version": "1.0.0",
   "description": "A cross-platform desktop launchpad for R/Shiny apps.",
   "author": {
     "name": "Raban Heller",
@@ -58,5 +58,9 @@
   "engines": {
     "node": ">=24 <25"
   },
-  "desktopName": "shinylaunchr.desktop"
+  "desktopName": "shinylaunchr.desktop",
+  "overrides": {
+    "tar": "^8.1.12",
+    "plist": "^5.2.2"
+  }
 }

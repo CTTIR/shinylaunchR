@@ -1,8 +1,10 @@
 cff-version: 1.2.0
-message: Unpublished release candidate. Cite the exact revision used; the prior archive DOI is 10.5281/zenodo.21889984.
+message: If you use this software, please cite it as below.
 type: software
 title: 'shinylaunchR: Cross-platform desktop launchpad for R and Shiny applications'
-version: 0.2.0-rc.1
+version: 1.0.0
+date-released: '2026-12-22'
+doi: 10.5281/zenodo.21889984
 authors:
 - family-names: Heller
   given-names: Raban

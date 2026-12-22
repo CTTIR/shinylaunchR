@@ -2,7 +2,7 @@
 
 Report suspected vulnerabilities privately through the repository's GitHub security reporting facility when available, or to the maintainer at raban.heller@outlook.com. Include a minimal reproduction and affected version; do not include real credentials or private datasets in public issues.
 
-The unpublished 0.2.0-rc.1 candidate is undergoing qualification. Platform, credential-store, packaged-app, signing and screen-reader qualification remains pending.
+Version 1.0.0 is distributed as unsigned installers. Signed-artifact, native credential-store, clean-install/upgrade/uninstall and human screen-reader qualification have not been carried out; see [the qualification record](docs/qualification.md).
 
 Electron renderers use context isolation, no Node integration and sandboxing. Privileged operations are exposed through a limited preload bridge, with main-process validation of arguments and sender identity. Permission requests are denied by default. Local app navigation is constrained by origin; hosted HTTPS pages remain remote content and can contact external services.
 

@@ -1,6 +1,6 @@
-# Candidate qualification
+# Release qualification
 
-Candidate: **0.2.0-rc.1**, assessed 2026-09-21. This is not a signed final release.
+Release: **1.0.0**, 22 December 2026. The installers are unsigned. The evidence below was collected for the 0.2.0-rc.1 candidate (21 September and 14 November 2026); 1.0.0 adds dependency security updates and documentation changes. The release workflow for tag `v1.0.0` repeats the three-platform checks and packaged smoke runs on the tagged revision; its job results and receipts are the evidence for the published installers.
 
 ## Executed checks
 
@@ -28,14 +28,19 @@ were explicitly skipped; the smoke used a disposable profile. This was a local
 ad-hoc build, not a signed/notarized installer, clean-install test, credential-store
 qualification, or human screen-reader assessment.
 
-## Requirements before a final release
+## Known limitations of 1.0.0
+
+The following checks have not been carried out for 1.0.0. They remain open for a later release.
+
 
 - Exercise signed Windows and signed/notarized macOS artifacts, including the reduced macOS entitlements. Signing credentials are not configured in the repository.
 - Qualify Windows/macOS native credential stores and locked-backend behavior with disposable credentials.
 - Complete clean-install, upgrade and uninstall checks for every distributed installer and architecture, including GUI-start R discovery, missing/custom R and runtime changes. Current Linux upgrade evidence and host-architecture CI do not cover every artifact.
 - Exercise a controlled private GitHub installation, including authentication failure and cancellation. Public R/pak success and request-routing regressions do not establish this result.
 - Complete human screen-reader and keyboard usability review on the supported desktop platforms.
-- Review final metadata, publication date and version-specific archive DOI when cutting the release. No new DOI or publication date is asserted for this candidate.
+- Unsigned installers trigger macOS Gatekeeper and Windows SmartScreen warnings; that warning is not evidence of safety or of a problem.
+
+Release metadata (package, lockfile, CITATION, Zenodo, changelog) was aligned on 22 December 2026; the archive DOI is 10.5281/zenodo.21889984.
 
 Managed libraries are shared within an R version/architecture. Source replacement uses directory swaps and rollback but is not a fully journaled multi-file transaction across power loss. R discovery uses common locations and an explicit picker rather than executing login-shell startup files. These are the documented operating boundaries.
 

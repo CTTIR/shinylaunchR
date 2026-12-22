@@ -1,7 +1,7 @@
 {
   "upload_type": "software",
   "title": "shinylaunchR: Cross-platform desktop launchpad for R and Shiny applications",
-  "version": "0.2.0-rc.1",
+  "version": "1.0.0",
   "description": "<p>shinylaunchR is a desktop launcher that presents R and Shiny applications as a grid of tiles and opens each one in its own native window while R runs in the background. Applications are grouped into three families: those shipped as R packages, those consisting of loose Shiny source files supplied as an archive, folder, gist or source repository, and those already hosted at a web address. Package tiles use the package's own logo where one exists, and locally supplied applications are staged into a private directory before being run. It is aimed at researchers and teams who want to distribute Shiny tools to colleagues who do not work from an R console.</p>",
   "creators": [
     {
@@ -30,5 +30,5 @@
       "resource_type": "software"
     }
   ],
-  "notes": "Metadata for unpublished 0.2.0-rc.1 candidate; assign publication date and version DOI only at release. Prior archive: 10.5281/zenodo.21889984."
+  "publication_date": "2026-12-22"
 }

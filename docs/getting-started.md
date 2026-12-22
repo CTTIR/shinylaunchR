@@ -1,6 +1,6 @@
 # Getting started
 
-This guide describes the unpublished 0.2.0-rc.1 candidate. Check the release's platform qualification before distributing installers.
+This guide describes version 1.0.0. Installers are unsigned; check the [qualification record](qualification.md) before distributing them.
 
 1. Install R ≥ 4.2 separately if you want local package or source apps. The launcher does not download R. Use **R Runtime → Point to existing R** when automatic discovery does not find your installation.
 2. Use a section's **+** tile to register a package, Shiny source app, or hosted HTTPS URL. For a package, provide its name and exported launcher function. For source apps, choose a folder, ZIP, HTTPS archive, gist, or GitHub source repository. Hosted URLs need no local R.
