@@ -2,7 +2,7 @@
 
 A desktop launchpad for R and Shiny applications, with package apps, staged Shiny source apps, and hosted HTTPS URLs. Click a tile to select it; double-click or press Enter to launch it in its own native window.
 
-**Version 1.0.0** (22 December 2026). Installers are unsigned; see the [qualification record](docs/qualification.md) for the executed platform checks and the known limitations.
+**[Version 1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.21889984)** (22 December 2026). Installers are unsigned; see the [qualification record](docs/qualification.md) for the executed platform checks and the known limitations.
 
 ## Getting started
 
@@ -66,16 +66,16 @@ Managed R installation, per-app renv libraries, persistent hosted sessions, fram
 
 Copyright © 2026 Raban Heller ([ORCID](https://orcid.org/0000-0001-8006-9742)). Licensed under Apache-2.0; see [LICENSE](LICENSE), [NOTICE](NOTICE), [LICENSING.md](LICENSING.md), and [third-party notices](THIRD_PARTY_LICENSES.md). R and Shiny are separate installations; their packages and applications have their own licenses. This project is independent of the R Foundation and Posit.
 
-Please cite version 1.0.0 with its Zenodo DOI `10.5281/zenodo.21889984`:
+Please cite the [archived source for version 1.0.0](https://doi.org/10.5281/zenodo.21889984).
 
 ```bibtex
 @software{heller_shinylaunchr,
   author = {Heller, Raban},
-  title = {{shinylaunchR}: Desktop launchpad for {R} and {Shiny} applications},
+  title = {{shinylaunchR}: Cross-platform desktop launchpad for {R} and {Shiny} applications},
   version = {1.0.0},
   year = {2026},
   doi = {10.5281/zenodo.21889984},
-  url = {https://github.com/CTTIR/shinylaunchR}
+  url = {https://doi.org/10.5281/zenodo.21889984}
 }
 ```
 
